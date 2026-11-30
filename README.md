@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/abinanthana005/Leetcode-Problems/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/abinanthana005/Leetcode-Problems/tree/master/0046-permutations) |
+| [0075-sort-colors](https://github.com/abinanthana005/Leetcode-Problems/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/abinanthana005/Leetcode-Problems/tree/master/0283-move-zeroes) |
 | [0654-maximum-binary-tree](https://github.com/abinanthana005/Leetcode-Problems/tree/master/0654-maximum-binary-tree) |
 | [0999-available-captures-for-rook](https://github.com/abinanthana005/Leetcode-Problems/tree/master/0999-available-captures-for-rook) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/abinanthana005/Leetcode-Problems/tree/master/0075-sort-colors) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/abinanthana005/Leetcode-Problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1637-widest-vertical-area-between-two-points-containing-no-points](https://github.com/abinanthana005/Leetcode-Problems/tree/master/1637-widest-vertical-area-between-two-points-containing-no-points) |
 | [1859-sorting-the-sentence](https://github.com/abinanthana005/Leetcode-Problems/tree/master/1859-sorting-the-sentence) |
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/abinanthana005/Leetcode-Problems/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/abinanthana005/Leetcode-Problems/tree/master/0283-move-zeroes) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/abinanthana005/Leetcode-Problems/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/abinanthana005/Leetcode-Problems/tree/master/2108-find-first-palindromic-string-in-the-array) |
@@ -330,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bubble Sort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/abinanthana005/Leetcode-Problems/tree/master/0075-sort-colors) |
 | [1859-sorting-the-sentence](https://github.com/abinanthana005/Leetcode-Problems/tree/master/1859-sorting-the-sentence) |
 ## Brainteaser
 |  |
@@ -356,5 +360,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/abinanthana005/Leetcode-Problems/tree/master/0075-sort-colors) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/abinanthana005/Leetcode-Problems/tree/master/1913-maximum-product-difference-between-two-pairs) |
 <!---LeetCode Topics End-->
