@@ -302,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0226-invert-binary-tree](https://github.com/abinanthana005/Leetcode-Problems/tree/master/0226-invert-binary-tree) |
 | [0654-maximum-binary-tree](https://github.com/abinanthana005/Leetcode-Problems/tree/master/0654-maximum-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/abinanthana005/Leetcode-Problems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/abinanthana005/Leetcode-Problems/tree/master/0938-range-sum-of-bst) |
@@ -315,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0226-invert-binary-tree](https://github.com/abinanthana005/Leetcode-Problems/tree/master/0226-invert-binary-tree) |
 | [0654-maximum-binary-tree](https://github.com/abinanthana005/Leetcode-Problems/tree/master/0654-maximum-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/abinanthana005/Leetcode-Problems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/abinanthana005/Leetcode-Problems/tree/master/0938-range-sum-of-bst) |
@@ -323,12 +325,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0226-invert-binary-tree](https://github.com/abinanthana005/Leetcode-Problems/tree/master/0226-invert-binary-tree) |
 | [0938-range-sum-of-bst](https://github.com/abinanthana005/Leetcode-Problems/tree/master/0938-range-sum-of-bst) |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/abinanthana005/Leetcode-Problems/tree/master/1028-recover-a-tree-from-preorder-traversal) |
 | [1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree](https://github.com/abinanthana005/Leetcode-Problems/tree/master/1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0226-invert-binary-tree](https://github.com/abinanthana005/Leetcode-Problems/tree/master/0226-invert-binary-tree) |
 | [1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree](https://github.com/abinanthana005/Leetcode-Problems/tree/master/1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree) |
 ## Divide and Conquer
 |  |
